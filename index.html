@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Synapse! — by Zoli Labs | Jogo de Memória e Puzzle Mobile</title>
+  <meta name="description" content="Synapse! é um jogo mobile gratuito de memória e puzzle da Zoli Labs. Leve, 100% offline, com Modo Aventura, Modo Clássico e 5 paletas dinâmicas." />
+  <meta property="og:title" content="Synapse! — by Zoli Labs" />
+  <meta property="og:description" content="Treine sua memória, acerte a sequência e quebre recordes. Grátis e offline no celular!" />
+  <meta property="og:image" content="assets/app-icon.jpg" />
+  <link rel="icon" type="image/jpeg" href="assets/app-icon.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Background decorative blobs -->
+  <div class="bg-top-band" aria-hidden="true"></div>
+
+  <!-- Floating Pill Navbar -->
+  <header class="nav-wrap">
+    <nav class="navbar" aria-label="Navegação principal">
+      <a href="#inicio" class="nav-brand">
+        <img src="assets/app-icon.jpg" alt="Ícone Synapse!" class="nav-icon" />
+        <span class="nav-brand-text">Synapse!</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#inicio" class="nav-pill active">Início</a></li>
+        <li><a href="#sobre-jogo" class="nav-pill">O Jogo</a></li>
+        <li><a href="#zoli-labs" class="nav-pill">Zoli Labs</a></li>
+        <li><a href="#faq" class="nav-pill">FAQ</a></li>
+      </ul>
+
+      <a href="#baixar" class="btn-arcade-yellow nav-cta">BAIXAR</a>
+    </nav>
+  </header>
+
+  <main class="page-container">
+
+    <!-- HERO SECTION -->
+    <section id="inicio" class="card hero-card">
+      <div class="hero-top-label">
+        <span class="arcade-title arcade-title-sm">O NOVO PUZZLE DE MEMÓRIA DA ZOLI LABS</span>
+      </div>
+
+      <div class="hero-grid">
+        <!-- Left column: Icon + description card -->
+        <div class="hero-left">
+          <div class="hero-icon-showcase">
+            <div class="icon-glow"></div>
+            <img src="assets/app-icon.jpg" alt="Synapse! App Icon" class="hero-app-icon" />
+            <div class="hero-logo-title">
+              <span class="arcade-title arcade-title-lg">SYNAPSE!</span>
+              <span class="hero-by">by Zoli Labs</span>
+            </div>
+          </div>
+
+          <div class="hero-desc-pill">
+            <span class="spark-badge" aria-hidden="true">⚡</span>
+            <p>
+              <strong>Synapse!</strong> é um jogo mobile gratuito de memória e reflexo rápido. Observe os blocos acenderem, repita a sequência sem errar e dispute recordes em partidas curtas e viciantes — onde e quando quiser.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right column: Store buttons + Zolinho Mascot -->
+        <div class="hero-right" id="baixar">
+          <div class="store-buttons">
+            <a href="#zoli-labs" class="store-btn store-btn-google" title="Chegando na Google Play">
+              <svg viewBox="0 0 24 24" class="store-svg" aria-hidden="true">
+                <path fill="#4285F4" d="M3.6 2.4c-.4.4-.6 1-.6 1.8v15.6c0 .8.2 1.4.6 1.8l.1.1 8.8-8.8v-.2L3.7 2.3l-.1.1z"/>
+                <path fill="#34A853" d="M15.4 15.6l-2.9-2.9v-.2l2.9-2.9.1.1 3.5 2c1 .6 1 1.5 0 2.1l-3.5 2-.1-.2z"/>
+                <path fill="#FBBC05" d="M15.5 15.5L12.5 12.5 3.6 21.4c.3.3.9.4 1.6 0l10.3-5.9z"/>
+                <path fill="#EA4335" d="M15.5 9.5L5.2 3.6c-.7-.4-1.3-.3-1.6 0l8.9 8.9 3-3z"/>
+              </svg>
+              <div class="store-btn-text">
+                <span class="store-sub">EM BREVE NO</span>
+                <span class="store-main">Google Play</span>
+              </div>
+            </a>
+
+            <a href="#faq" class="store-btn store-btn-apple" title="Em breve no iOS">
+              <svg viewBox="0 0 24 24" class="store-svg" aria-hidden="true">
+                <path fill="currentColor" d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.09-.52 2.72-1.3z"/>
+              </svg>
+              <div class="store-btn-text">
+                <span class="store-sub">EM BREVE NA</span>
+                <span class="store-main">App Store</span>
+              </div>
+            </a>
+          </div>
+
+          <div class="mascot-stage">
+            <div class="mascot-speech">Oi! Eu sou o <strong>Zolinho</strong>! ⚡</div>
+            <img src="assets/zolinho.webp" alt="Zolinho, mascote da Zoli Labs" class="mascot-img" />
+            <div class="mascot-shadow" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-footer-note">
+        Lançamento oficial primeiro para Android (Google Play) e em breve para iOS.
+      </div>
+    </section>
+
+    <!-- SECTION 2: WHAT IS SYNAPSE + INTERACTIVE 3x3 MINI-GAME -->
+    <section id="sobre-jogo" class="card light-card reveal">
+      <div class="overview-grid">
+        <div class="overview-left">
+          <span class="eyebrow">VISÃO GERAL</span>
+          <h2 class="arcade-title arcade-title-md">O QUE É O SYNAPSE!?</h2>
+          <p class="section-lead">
+            Teste sua memória agora mesmo! Clique em <strong>Jogar Demo</strong>, memorize a ordem em que os blocos acendem e repita.
+          </p>
+
+          <!-- Interactive 3x3 Mini-Board -->
+          <div class="mini-game-frame">
+            <div class="mini-game-hud">
+              <span id="demo-status" class="demo-status">Pronto para testar?</span>
+              <button id="demo-start-btn" type="button" class="btn-demo">▶ Jogar Demo</button>
+            </div>
+            <div class="mini-board" id="mini-board" role="group" aria-label="Mini tabuleiro interativo do Synapse">
+              <button class="tile tile-purple" data-idx="0" aria-label="Bloco 1"></button>
+              <button class="tile tile-yellow" data-idx="1" aria-label="Bloco 2"></button>
+              <button class="tile tile-pink" data-idx="2" aria-label="Bloco 3"></button>
+              <button class="tile tile-cyan" data-idx="3" aria-label="Bloco 4"></button>
+              <button class="tile tile-blue" data-idx="4" aria-label="Bloco 5"></button>
+              <button class="tile tile-green" data-idx="5" aria-label="Bloco 6"></button>
+              <button class="tile tile-pink" data-idx="6" aria-label="Bloco 7"></button>
+              <button class="tile tile-yellow" data-idx="7" aria-label="Bloco 8"></button>
+              <button class="tile tile-orange" data-idx="8" aria-label="Bloco 9"></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="overview-right">
+          <div class="overview-intro-box">
+            <p>
+              <strong>Synapse!</strong> mistura o visual colorido e satisfatório dos melhores jogos arcade com desafios reais de memória visual. Cada acerto acelera o ritmo, libera combos e testa até onde o seu cérebro consegue ir.
+            </p>
+          </div>
+
+          <div class="feature-stack">
+            <div class="feature-item">
+              <div class="feature-icon fi-blue">🗺️</div>
+              <div>
+                <h3>MODO AVENTURA POR FASES</h3>
+                <p>Evolua fase a fase, conquiste 3 estrelas e desbloqueie desafios cada vez mais rápidos.</p>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <div class="feature-icon fi-yellow">🏆</div>
+              <div>
+                <h3>MODO CLÁSSICO INFINITO</h3>
+                <p>Sem limite de rodadas: quebre seu próprio recorde e desafie seus amigos a baterem sua pontuação.</p>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <div class="feature-icon fi-pink">🎨</div>
+              <div>
+                <h3>5 PALETAS DINÂMICAS</h3>
+                <p>Visual vibrante que muda ao longo do jogo, com feedback tátil, som satisfatório e zero poluição.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: HIGHLIGHTS (HONEST REAL SPECS, BLOCK BLAST CARD STYLE) -->
+    <section class="card tint-card reveal">
+      <span class="eyebrow">FEITO PARA JOGAR TODO DIA</span>
+      <h2 class="arcade-title arcade-title-md">RÁPIDO, LEVE E IMPOSSÍVEL DE LARGAR</h2>
+      <p class="section-lead">
+        Pensado para abrir em segundos na fila, no intervalo ou antes de dormir — sem travar e sem precisar de internet.
+      </p>
+
+      <div class="metrics-grid">
+        <div class="metric-card">
+          <span class="metric-value">100%</span>
+          <span class="metric-label">GRÁTIS</span>
+          <p>Jogue à vontade sem precisar pagar para começar.</p>
+        </div>
+
+        <div class="metric-card">
+          <span class="metric-value">OFFLINE</span>
+          <span class="metric-label">SEM INTERNET</span>
+          <p>Funciona no modo avião, no metrô ou onde você estiver.</p>
+        </div>
+
+        <div class="metric-card">
+          <span class="metric-value">2 MODOS</span>
+          <span class="metric-label">AVENTURA + CLÁSSICO</span>
+          <p>Fases com estrelas ou corrida infinita por recorde.</p>
+        </div>
+
+        <div class="metric-card">
+          <span class="metric-value">5 TEMAS</span>
+          <span class="metric-label">PALETAS VIVAS</span>
+          <p>Cores vibrantes e contraste limpo em cada partida.</p>
+        </div>
+
+        <div class="metric-card">
+          <span class="metric-value">~10 MB</span>
+          <span class="metric-label">ULTRA LEVE</span>
+          <p>Baixa rápido e ocupa quase nada na memória do celular.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: ZOLI LABS + SOCIALS -->
+    <section id="zoli-labs" class="card light-card reveal">
+      <div class="studio-header">
+        <div>
+          <span class="eyebrow">QUEM FAZ</span>
+          <h2 class="arcade-title arcade-title-md">CONHEÇA A ZOLI LABS</h2>
+        </div>
+        <img src="assets/zoli-z.png" alt="Logo Zoli Labs" class="studio-badge-logo" />
+      </div>
+
+      <p class="section-lead">
+        A <strong>Zoli Labs</strong> é um estúdio independente brasileiro focado em criar jogos mobile leves, divertidos e com personalidade. Siga nossas redes para acompanhar os bastidores, desafios de recorde e os próximos lançamentos!
+      </p>
+
+      <div class="social-cards-grid">
+        <a href="https://www.instagram.com/zoli.labs/" target="_blank" rel="noopener noreferrer" class="social-card sc-insta">
+          <div class="sc-top">
+            <span class="sc-tag">INSTAGRAM</span>
+            <span class="sc-arrow">↗</span>
+          </div>
+          <h3>@zoli.labs</h3>
+          <p>Bastidores da criação, novidades do Synapse! e desafios com a galera.</p>
+          <span class="sc-cta">SEGUIR NO INSTAGRAM</span>
+        </a>
+
+        <a href="https://www.tiktok.com/@zoli.labs" target="_blank" rel="noopener noreferrer" class="social-card sc-tiktok">
+          <div class="sc-top">
+            <span class="sc-tag">TIKTOK</span>
+            <span class="sc-arrow">↗</span>
+          </div>
+          <h3>@zoli.labs</h3>
+          <p>Vídeos curtos de gameplay, recordes impossíveis e evolução dos jogos.</p>
+          <span class="sc-cta">SEGUIR NO TIKTOK</span>
+        </a>
+
+        <a href="https://www.youtube.com/@ZoliLabs" target="_blank" rel="noopener noreferrer" class="social-card sc-yt">
+          <div class="sc-top">
+            <span class="sc-tag">YOUTUBE</span>
+            <span class="sc-arrow">↗</span>
+          </div>
+          <h3>@ZoliLabs</h3>
+          <p>Shorts, atualizações completas e os próximos projetos da Zoli Labs.</p>
+          <span class="sc-cta">INSCREVER-SE NO YOUTUBE</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- SECTION 5: FAQ ACCORDION -->
+    <section id="faq" class="card light-card reveal">
+      <div class="faq-header">
+        <span class="eyebrow">DÚVIDAS FREQUENTES</span>
+        <h2 class="arcade-title arcade-title-md">PERGUNTAS E RESPOSTAS</h2>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>
+            <span>O SYNAPSE! É GRATUITO PARA JOGAR?</span>
+            <span class="faq-toggle" aria-hidden="true"></span>
+          </summary>
+          <p>Sim! O Synapse! é 100% gratuito para baixar e jogar. Você pode aproveitar o Modo Aventura e o Modo Clássico sem precisar comprar nada.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>POSSO JOGAR OFFLINE SEM INTERNET?</span>
+            <span class="faq-toggle" aria-hidden="true"></span>
+          </summary>
+          <p>Pode sim! O jogo funciona perfeitamente offline, ideal para jogar em viagens, no transporte ou em qualquer lugar sem Wi-Fi ou 4G.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>QUANDO O SYNAPSE! CHEGA PARA IPHONE (iOS)?</span>
+            <span class="faq-toggle" aria-hidden="true"></span>
+          </summary>
+          <p>Nosso lançamento inicial acontece primeiro no Android (Google Play). Logo após a validação inicial, levaremos o Synapse! também para a App Store (iOS).</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>PRECISO CRIAR CONTA PARA JOGAR?</span>
+            <span class="faq-toggle" aria-hidden="true"></span>
+          </summary>
+          <p>Não! Você abre o jogo e já sai jogando na hora, sem cadastros obrigatórios. Seu progresso e recordes ficam salvos diretamente no seu aparelho.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>COMO MANDAR SUGESTÕES OU REPORTAR UM BUG?</span>
+            <span class="faq-toggle" aria-hidden="true"></span>
+          </summary>
+          <p>É só mandar um e-mail para <a href="mailto:tomazolilabs@gmail.com">tomazolilabs@gmail.com</a> ou chamar a gente no Instagram <a href="https://www.instagram.com/zoli.labs/" target="_blank" rel="noopener noreferrer">@zoli.labs</a>.</p>
+        </details>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer-wrap">
+    <div class="card footer-card">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand-row">
+            <img src="assets/app-icon.jpg" alt="Synapse!" class="footer-icon" />
+            <div>
+              <span class="arcade-title arcade-title-sm">SYNAPSE!</span>
+              <p class="footer-sub">by Zoli Labs</p>
+            </div>
+          </div>
+          <p class="footer-copy">
+            Jogos mobile leves, coloridos e feitos para desafiar sua mente todos os dias.
+          </p>
+          <div class="footer-meta">
+            <p>© 2026 Zoli Labs. Todos os direitos reservados.</p>
+            <p>Suporte: <a href="mailto:tomazolilabs@gmail.com">tomazolilabs@gmail.com</a></p>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>LEGAL</h4>
+          <ul>
+            <li><a href="termos.html">Termos de Serviço</a></li>
+            <li><a href="https://gustavotomazoli.github.io/synapse-privacy/" target="_blank" rel="noopener noreferrer">Política de Privacidade</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>REDES SOCIAIS</h4>
+          <div class="footer-socials">
+            <a href="https://www.instagram.com/zoli.labs/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Zoli Labs" class="fs-btn">IG</a>
+            <a href="https://www.tiktok.com/@zoli.labs" target="_blank" rel="noopener noreferrer" aria-label="TikTok Zoli Labs" class="fs-btn">TT</a>
+            <a href="https://www.youtube.com/@ZoliLabs" target="_blank" rel="noopener noreferrer" aria-label="YouTube Zoli Labs" class="fs-btn">YT</a>
+            <a href="mailto:tomazolilabs@gmail.com" aria-label="E-mail Zoli Labs" class="fs-btn">✉</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
